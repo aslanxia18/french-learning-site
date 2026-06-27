@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bonjour 100 | 法语入门学习站</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="tower-bg" aria-hidden="true">
+      <div class="sun"></div>
+      <div class="cloud cloud-one"></div>
+      <div class="cloud cloud-two"></div>
+      <div class="tower-face">
+        <div class="beret"></div>
+        <div class="tower-tip"></div>
+        <div class="tower-neck"></div>
+        <div class="tower-body">
+          <span class="eye left"></span>
+          <span class="eye right"></span>
+          <span class="smile"></span>
+          <span class="beam beam-a"></span>
+          <span class="beam beam-b"></span>
+          <span class="beam beam-c"></span>
+        </div>
+        <div class="tower-legs">
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+
+    <main class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">B</span>
+          <div>
+            <p>Bonjour 100</p>
+            <small>法语入门句子练习</small>
+          </div>
+        </div>
+
+        <nav class="nav-list" aria-label="页面导航">
+          <a class="active" href="#learn">第一页 · 学习区</a>
+          <a href="#practice">填空练习</a>
+          <a href="#method">学习法</a>
+          <a href="#attractions">法国景点</a>
+          <a href="#source">来源说明</a>
+          <span>100 句分类</span>
+          <a href="#cat-greetings">问候与礼貌</a>
+          <a href="#cat-intro">自我介绍</a>
+          <a href="#cat-daily">日常需求</a>
+          <a href="#cat-time">时间与数字</a>
+          <a href="#cat-travel">交通与问路</a>
+          <a href="#cat-food">餐饮购物</a>
+          <a href="#cat-help">求助与安全</a>
+        </nav>
+      </aside>
+
+      <section class="content">
+        <section class="hero" id="learn">
+          <p class="eyebrow">从 100 句开始，不背语法森林</p>
+          <h1>每天开口 10 分钟，先把法语说成“能用”。</h1>
+          <p class="hero-copy">
+            这里整理了入门级常用法语句子，并配套中文含义、发音提示、填空选择题和学习法。适合零基础先建立语感。
+          </p>
+          <div class="hero-actions">
+            <a href="#phrases" class="primary-action">开始看 100 句</a>
+            <button id="randomPractice" class="ghost-action">随机练 1 题</button>
+          </div>
+        </section>
+
+        <section class="quick-board" aria-label="学习概览">
+          <div>
+            <strong>100</strong>
+            <span>入门句</span>
+          </div>
+          <div>
+            <strong>7</strong>
+            <span>生活场景</span>
+          </div>
+          <div>
+            <strong>填空</strong>
+            <span>即时反馈</span>
+          </div>
+        </section>
+
+        <section class="panel" id="practice">
+          <div class="section-heading">
+            <p class="eyebrow">练习区</p>
+            <h2>填空选择题</h2>
+            <p>先看中文意思，再选出空缺的法语词。答错没关系，语言就是靠这种小碰撞变熟的。</p>
+          </div>
+          <div class="quiz-card">
+            <p class="quiz-meta" id="quizMeta">题目 1 / 100</p>
+            <h3 id="quizPrompt"></h3>
+            <p class="quiz-translation" id="quizTranslation"></p>
+            <button id="speakQuestion" class="listen-action" type="button">听这一句</button>
+            <div class="options" id="quizOptions"></div>
+            <p class="feedback" id="quizFeedback" aria-live="polite"></p>
+            <button id="nextQuestion" class="primary-action">下一题</button>
+          </div>
+        </section>
+
+        <section class="panel method-panel" id="method">
+          <div class="section-heading">
+            <p class="eyebrow">学习法</p>
+            <h2>10 分钟开口循环</h2>
+          </div>
+          <div class="method-grid">
+            <article>
+              <span>01</span>
+              <h3>先听/看一句</h3>
+              <p>只抓关键词，不急着分析语法。比如 Je voudrais 先记成“我想要”。</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>遮住法语说中文</h3>
+              <p>看到“多少钱？”时，试着自己说出 C'est combien ?，卡住就看答案。</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>做填空题</h3>
+              <p>用选项降低难度，先训练“认得出来”，再慢慢训练“说得出来”。</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h3>替换一个词</h3>
+              <p>把 Je voudrais un café. 换成 Je voudrais de l'eau.，一句变三句。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel" id="phrases">
+          <div class="section-heading">
+            <p class="eyebrow">学习区</p>
+            <h2>入门级法语 100 句</h2>
+            <p>按使用场景分组；每句含法语、中文和简短发音提示。左侧目录可以快速跳到分类。</p>
+          </div>
+          <div id="phraseGroups" class="phrase-groups"></div>
+        </section>
+
+        <section class="panel attractions-panel" id="attractions">
+          <div class="section-heading">
+            <p class="eyebrow">法国景点</p>
+            <h2>先认识这些著名地方</h2>
+            <p>学语言的时候顺手认识文化和地点，会更容易记住句子。下面是法国旅行和文化里很常见的代表景点。</p>
+          </div>
+          <div id="attractionList" class="attraction-list"></div>
+        </section>
+
+        <section class="panel source-panel" id="source">
+          <div class="section-heading">
+            <p class="eyebrow">来源说明</p>
+            <h2>不是瞎编的内容</h2>
+            <p>
+              本页基础表达参考并核对了
+              <a href="https://en.wikivoyage.org/wiki/French_phrasebook" target="_blank" rel="noreferrer">Wikivoyage French phrasebook</a>
+              的常见入门场景，再整理为适合中文初学者使用的 100 句学习清单。
+              法国景点介绍参考了法国热门文化景点排行与 UNESCO 世界遗产资料。
+            </p>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
